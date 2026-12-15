@@ -336,8 +336,12 @@ render_html(
     fill: {warna['text']} !important;
     }}
 
-    #MainMenu, footer {{
-    visibility: hidden;
+    #MainMenu, footer,
+    [data-testid="stToolbar"],
+    [data-testid="stDecoration"],
+    [data-testid="stHeaderActionElements"],
+    [data-testid="stStatusWidget"] {{
+    display: none !important;
     }}
 
     .block-container {{
