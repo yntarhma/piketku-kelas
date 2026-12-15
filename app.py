@@ -337,11 +337,18 @@ render_html(
     }}
 
     #MainMenu, footer,
-    [data-testid="stToolbar"],
     [data-testid="stDecoration"],
+    [data-testid="stToolbarActions"],
     [data-testid="stHeaderActionElements"],
     [data-testid="stStatusWidget"] {{
     display: none !important;
+    }}
+
+    [data-testid="stExpandSidebarButton"],
+    [data-testid="collapsedControl"] {{
+    display: flex !important;
+    visibility: visible !important;
+    color: {warna['text']} !important;
     }}
 
     .block-container {{
