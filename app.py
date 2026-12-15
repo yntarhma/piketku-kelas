@@ -847,16 +847,6 @@ with st.sidebar:
     st.caption("PiketKu Kelas • Multi-Pengguna")
     st.caption("Prodi Teknologi Informasi")
 
-if is_mobile:
-    st.radio(
-        "Menu Cepat",
-        DAFTAR_MENU,
-        key="menu_mobile_nav",
-        horizontal=True,
-        on_change=lambda: pindah_halaman(st.session_state.menu_mobile_nav),
-        label_visibility="collapsed",
-    )
-
 semua_mahasiswa = ambil_semua_mahasiswa()
 semua_riwayat = ambil_semua_riwayat()
 
